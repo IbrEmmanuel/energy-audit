@@ -1,0 +1,1 @@
+# SolarView ProGuard rules

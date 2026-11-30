@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SolarView</string>
+    <string name="welcome_title">Smart Solar Data\nWork For You</string>
+    <string name="skip">Skip</string>
+    <string name="solar_production">Solar Production</string>
+    <string name="energy_savings">Energy Savings</string>
+    <string name="monitoring_system">Monitoring System</string>
+    <string name="devices_count">3 Devices</string>
+    <string name="main_solar_system">Main Solar System</string>
+    <string name="current_power">Current Power</string>
+    <string name="vs_yesterday">12% vs yesterday</string>
+    <string name="system_overview">System Overview</string>
+    <string name="environmental_impact">Environmental Impact</string>
+    <string name="clear_sky">Clear Sky</string>
+    <string name="energy_production_trend">Energy Production Trend</string>
+    <string name="home">Home</string>
+    <string name="analytics">Analytics</string>
+    <string name="devices">Devices</string>
+    <string name="alerts">Alerts</string>
+    <string name="settings">Settings</string>
+</resources>

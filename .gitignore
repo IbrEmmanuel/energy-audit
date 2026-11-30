@@ -49,3 +49,14 @@ next-env.d.ts
 
 .vercel
 .env*
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+*.aab
+
+# SolarView API
+backend/node_modules/

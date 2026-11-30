@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="olive_primary">#FF5D633E</color>
+    <color name="olive_dark">#FF1A1C16</color>
+    <color name="olive_mid">#FF3E4330</color>
+    <color name="off_white">#FFF5F5F0</color>
+    <color name="card_white">#FFFFFFFF</color>
+    <color name="text_dark">#FF1A1C16</color>
+    <color name="text_muted">#FF6B6F5E</color>
+    <color name="accent_green">#FF7A8450</color>
+    <color name="gauge_track">#FFE8E9E3</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ic_launcher_background">#FF5D633E</color>
+</resources>
